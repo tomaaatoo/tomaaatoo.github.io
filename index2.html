@@ -1,1 +1,73 @@
 
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TRAVEL JOURNAL</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>TRAVEL JOURNAL</h1>
+    <p>旅の思い出を、ここに。</p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p class="sub-title">MY LITTLE TRAVEL DIARY</p>
+      <h2>日常を離れて、<br>新しい景色に出会う。</h2>
+      <p>訪れた場所、見た景色、忘れたくない瞬間。</p>
+    </section>
+
+    <section class="travels">
+      <h2>My Travels</h2>
+      <p class="description">これまでに訪れた場所</p>
+
+      <div class="travel-list">
+
+        <article class="travel-card">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800" alt="韓国の街並み">
+          <div class="card-text">
+            <p class="date">KOREA</p>
+            <h3>Seoul, Korea</h3>
+            <p>街歩きやショッピングを楽しんだ旅。</p>
+          </div>
+        </article>
+
+        <article class="travel-card">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800" alt="京都の街並み">
+          <div class="card-text">
+            <p class="date">JAPAN</p>
+            <h3>Kyoto, Japan</h3>
+            <p>歴史ある街並みと落ち着いた時間。</p>
+          </div>
+        </article>
+
+        <article class="travel-card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" alt="海辺の風景">
+          <div class="card-text">
+            <p class="date">JAPAN</p>
+            <h3>Okinawa, Japan</h3>
+            <p>青い海とゆったりした時間を満喫。</p>
+          </div>
+        </article>
+
+      </div>
+
+      <button id="moreButton">旅のメッセージを見る</button>
+      <p id="message" class="hidden">
+        何気ない景色も、旅先では特別な思い出になる。
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 TRAVEL JOURNAL</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
