@@ -1,156 +1,195 @@
 
+/* 基本設定 */
 * {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  background: #666666;
-  color: #ffffff;
-  font-family: sans-serif;
+  background: #ffffff;
+  color: #33363a;
+  font-family: "Helvetica Neue", Arial, sans-serif;
 }
 
+/* ヘッダー */
 header {
   text-align: center;
-  padding: 35px 15px;
-  border-bottom: 1px solid #ddd8ce;
+  padding: 45px 15px;
+  border-bottom: 1px solid #e5e5e5;
 }
 
 header h1 {
   font-size: 25px;
-  letter-spacing: 5px;
+  font-weight: 400;
+  letter-spacing: 7px;
+  margin: 0;
 }
 
 header p {
-  font-size: 12px;
-  color: #888;
-  letter-spacing: 2px;
+  font-size: 11px;
+  color: #999da2;
+  letter-spacing: 3px;
+  margin-top: 12px;
 }
 
+/* メイン */
 main {
-  max-width: 1000px;
+  max-width: 1100px;
   margin: auto;
-  padding: 30px 20px;
+  padding: 30px 30px;
 }
 
+/* トップの紹介 */
 .intro {
   text-align: center;
-  padding: 70px 10px;
+  padding: 100px 10px 110px;
 }
 
 .sub-title {
-  letter-spacing: 3px;
-  color: #a58c6b;
-  font-size: 12px;
+  color: #999da2;
+  font-size: 11px;
+  letter-spacing: 4px;
 }
 
 .intro h2 {
-  font-size: 32px;
-  line-height: 1.7;
-  font-weight: normal;
-}
-
-.intro p:last-child {
-  color: #888;
-  font-size: 13px;
-}
-
-.travels {
-  text-align: center;
-  padding: 30px 0 70px;
-}
-
-.travels h2 {
-  font-size: 27px;
+  font-size: 34px;
+  line-height: 1.8;
+  font-weight: 300;
   letter-spacing: 3px;
 }
 
-.description {
+.intro p:last-child {
   color: #999;
   font-size: 13px;
-  margin-bottom: 35px;
+  letter-spacing: 1px;
 }
 
+/* 旅行写真 */
+.travels {
+  text-align: center;
+  padding: 30px 0 100px;
+}
+
+.travels h2 {
+  font-size: 26px;
+  font-weight: 400;
+  letter-spacing: 5px;
+}
+
+.description {
+  font-size: 12px;
+  color: #999da2;
+  letter-spacing: 2px;
+  margin-bottom: 45px;
+}
+
+/* 写真カード */
 .travel-list {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  gap: 25px;
   text-align: left;
 }
 
 .travel-card {
-  background: white;
+  background: #fff;
+  border: 1px solid #eeeeee;
   padding-bottom: 20px;
+  transition: 0.3s;
+}
+
+.travel-card:hover {
+  transform: translateY(-5px);
 }
 
 .travel-card img {
   width: 100%;
-  height: 200px;
+  height: 240px;
   object-fit: cover;
+  display: block;
 }
 
 .card-text {
-  padding: 0 15px;
+  padding: 8px 18px;
 }
 
 .date {
-  color: #a58c6b;
-  font-size: 11px;
-  letter-spacing: 2px;
+  font-size: 10px;
+  color: #9da1a6;
+  letter-spacing: 3px;
 }
 
 .card-text h3 {
   font-size: 18px;
+  font-weight: 400;
+  letter-spacing: 1px;
 }
 
 .card-text p:last-child {
   font-size: 12px;
-  color: #888;
-  line-height: 1.8;
+  color: #888d93;
+  line-height: 1.9;
 }
 
+/* ボタン */
 button {
-  margin-top: 35px;
-  padding: 13px 25px;
-  border: 1px solid #a58c6b;
-  background: transparent;
-  color: #806b50;
+  margin-top: 45px;
+  padding: 14px 32px;
+  border: 1px solid #aeb2b7;
+  background: white;
+  color: #555a60;
+  font-size: 12px;
+  letter-spacing: 2px;
   cursor: pointer;
+  transition: 0.3s;
 }
 
 button:hover {
-  background: #a58c6b;
+  background: #555a60;
   color: white;
+}
+
+#message {
+  margin-top: 25px;
+  font-size: 13px;
+  color: #777d83;
+  letter-spacing: 1px;
 }
 
 .hidden {
   display: none;
 }
 
-#message {
-  margin-top: 20px;
-  font-size: 14px;
-}
-
+/* フッター */
 footer {
   text-align: center;
-  padding: 25px;
-  background: #eae6dd;
-  font-size: 11px;
-  letter-spacing: 2px;
+  padding: 35px;
+  background: #f5f5f5;
+  color: #999da2;
+  font-size: 10px;
+  letter-spacing: 3px;
 }
 
+/* スマートフォン対応 */
 @media (max-width: 650px) {
-  .travel-list {
-    grid-template-columns: 1fr;
+  main {
+    padding: 20px;
   }
 
-  .travel-card img {
-    height: 230px;
+  .intro {
+    padding: 70px 10px;
   }
 
   .intro h2 {
     font-size: 25px;
   }
-}
 
+  .travel-list {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .travel-card img {
+    height: 250px;
+  }
+}
